@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.idea/
+.vscode/
+# If you don't want to commit the model, comment this out
+# digit_resnet_model.h5
